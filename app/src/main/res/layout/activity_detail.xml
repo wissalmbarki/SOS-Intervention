@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- el layout ta3 el fiche d'intervention (el activité 2) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fond_normal"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <!-- el titre fo9 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bleu_titre"
+        android:padding="16dp"
+        android:text="@string/titre_detail"
+        android:textColor="@color/blanc"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- ScrollView bech el contenu yetscrolla ken kbir 3al ecran -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- el rang fil liste: Intervenant n°4 sur 12 -->
+            <TextView
+                android:id="@+id/tvRang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texte_secondaire"
+                android:textSize="16sp" />
+
+            <ImageView
+                android:id="@+id/ivIcone"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:layout_marginTop="16dp"
+                android:contentDescription="@null" />
+
+            <TextView
+                android:id="@+id/tvNom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/texte_principal"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvSpecialite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texte_secondaire"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvDisponibilite"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvTarif"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textColor="@color/tarif_normal"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/tvTelephone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/texte_principal"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/texte_principal"
+                android:textSize="16sp" />
+
+            <!-- el 3 boutons ta3 les actions rapides + bouton retour -->
+            <Button
+                android:id="@+id/btnAppeler"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/btn_appeler" />
+
+            <Button
+                android:id="@+id/btnLocaliser"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_localiser" />
+
+            <Button
+                android:id="@+id/btnDevis"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_devis" />
+
+            <Button
+                android:id="@+id/btnRetour"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_retour" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
