@@ -31,17 +31,17 @@ public class DetailActivity extends AppCompatActivity {
         Intent intent = getIntent();
 
         // na9raw el extras b nafs el cles elli 7attinehom fil MainActivity
-        nom = intent.getStringExtra(Constantes.AB_EXPERT_NOM);
-        specialite = intent.getStringExtra(Constantes.AB_EXPERT_SPECIALITE);
-        double tarif = intent.getDoubleExtra(Constantes.AB_EXPERT_TARIF, 0);
-        telephone = intent.getStringExtra(Constantes.AB_EXPERT_TELEPHONE);
-        email = intent.getStringExtra(Constantes.AB_EXPERT_EMAIL);
-        latitude = intent.getDoubleExtra(Constantes.AB_EXPERT_LATITUDE, 0);
-        longitude = intent.getDoubleExtra(Constantes.AB_EXPERT_LONGITUDE, 0);
-        boolean disponible = intent.getBooleanExtra(Constantes.AB_EXPERT_DISPONIBLE, false);
-        int icone = intent.getIntExtra(Constantes.AB_EXPERT_ICONE, 0);
-        int position = intent.getIntExtra(Constantes.AB_EXPERT_POSITION, 0);
-        int total = intent.getIntExtra(Constantes.AB_EXPERT_TOTAL, 0);
+        nom = intent.getStringExtra(Constantes.MW_EXPERT_NOM);
+        specialite = intent.getStringExtra(Constantes.MW_EXPERT_SPECIALITE);
+        double tarif = intent.getDoubleExtra(Constantes.MW_EXPERT_TARIF, 0);
+        telephone = intent.getStringExtra(Constantes.MW_EXPERT_TELEPHONE);
+        email = intent.getStringExtra(Constantes.MW_EXPERT_EMAIL);
+        latitude = intent.getDoubleExtra(Constantes.MW_EXPERT_LATITUDE, 0);
+        longitude = intent.getDoubleExtra(Constantes.MW_EXPERT_LONGITUDE, 0);
+        boolean disponible = intent.getBooleanExtra(Constantes.MW_EXPERT_DISPONIBLE, false);
+        int icone = intent.getIntExtra(Constantes.MW_EXPERT_ICONE, 0);
+        int position = intent.getIntExtra(Constantes.MW_EXPERT_POSITION, 0);
+        int total = intent.getIntExtra(Constantes.MW_EXPERT_TOTAL, 0);
 
         // nel9aw el views mel layout activity_detail.xml
         TextView tvRang = findViewById(R.id.tvRang);
