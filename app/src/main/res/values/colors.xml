@@ -2,4 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- el alwen elli bech nesta3mlouhom fil app -->
+    <color name="blanc">#FFFFFF</color>
+    <color name="fond_normal">#FFFFFF</color>
+    <!-- el gris el fat7: lil ligne mta3 el expert indisponible ghali -->
+    <color name="fond_gris">#D9D9D9</color>
+    <color name="texte_principal">#212121</color>
+    <color name="texte_secondaire">#616161</color>
+    <color name="tarif_normal">#00695C</color>
+    <color name="rouge">#D32F2F</color>
+    <color name="vert">#2E7D32</color>
+    <color name="separateur">#E0E0E0</color>
+    <color name="bleu_titre">#1565C0</color>
 </resources>
